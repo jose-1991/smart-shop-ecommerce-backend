@@ -1,0 +1,4 @@
+com\smartshop\controller\AuthControllerTest.class
+com\smartshop\service\AuthServiceTest.class
+com\smartshop\controller\ProductControllerTest.class
+com\smartshop\service\ProductServiceTest.class
